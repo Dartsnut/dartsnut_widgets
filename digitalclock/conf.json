@@ -1,0 +1,167 @@
+{
+  "id": "digitalclock",
+  "type": "widget",
+  "name": "Digital Clock",
+  "author": "Dartsnut",
+  "version": "1.1.5",
+  "description": "Displays current time (hh:mm) and date (dd/mm/yy) in a digital clock format.",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [
+    {
+      "id": "location",
+      "name": "Location",
+      "type": "location",
+      "desc": "Location for which to display time.",
+      "default": {
+        "name": "Shenzhen, Guangdong, China",
+        "lat": "22.546",
+        "lng": "114.116",
+        "timezone": "Asia/Shanghai"
+      }
+    },
+    {
+      "id": "hourColor",
+      "name": "Hour Color",
+      "type": "dropdown",
+      "desc": "Select the color for the hour digits.",
+      "options": [
+        {
+          "display": "Hot Pink",
+          "value": "#FF1493"
+        },
+        {
+          "display": "Electric Cyan",
+          "value": "#00FFFF"
+        },
+        {
+          "display": "Bright Yellow",
+          "value": "#FFFF00"
+        },
+        {
+          "display": "Lime Green",
+          "value": "#00FF00"
+        },
+        {
+          "display": "Coral",
+          "value": "#FF6B6B"
+        }
+      ],
+      "default": "#FF1493"
+    },
+    {
+      "id": "colonColor",
+      "name": "Colon Color",
+      "type": "dropdown",
+      "desc": "Select the color for the colon separator.",
+      "options": [
+        {
+          "display": "Hot Pink",
+          "value": "#FF1493"
+        },
+        {
+          "display": "Electric Cyan",
+          "value": "#00FFFF"
+        },
+        {
+          "display": "Bright Yellow",
+          "value": "#FFFF00"
+        },
+        {
+          "display": "Lime Green",
+          "value": "#00FF00"
+        },
+        {
+          "display": "Coral",
+          "value": "#FF6B6B"
+        }
+      ],
+      "default": "#00FFFF"
+    },
+    {
+      "id": "minuteColor",
+      "name": "Minute Color",
+      "type": "dropdown",
+      "desc": "Select the color for the minute digits.",
+      "options": [
+        {
+          "display": "Hot Pink",
+          "value": "#FF1493"
+        },
+        {
+          "display": "Electric Cyan",
+          "value": "#00FFFF"
+        },
+        {
+          "display": "Bright Yellow",
+          "value": "#FFFF00"
+        },
+        {
+          "display": "Lime Green",
+          "value": "#00FF00"
+        },
+        {
+          "display": "Coral",
+          "value": "#FF6B6B"
+        }
+      ],
+      "default": "#FF1493"
+    },
+    {
+      "id": "dateColor",
+      "name": "Date Color",
+      "type": "dropdown",
+      "desc": "Select the color for the date display.",
+      "options": [
+        {
+          "display": "Hot Pink",
+          "value": "#FF1493"
+        },
+        {
+          "display": "Electric Cyan",
+          "value": "#00FFFF"
+        },
+        {
+          "display": "Bright Yellow",
+          "value": "#FFFF00"
+        },
+        {
+          "display": "Lime Green",
+          "value": "#00FF00"
+        },
+        {
+          "display": "Coral",
+          "value": "#FF6B6B"
+        }
+      ],
+      "default": "#00FFFF"
+    },
+    {
+      "id": "displayType",
+      "name": "Display Type",
+      "type": "dropdown",
+      "desc": "Choose Standard (12-hour, no leading zero) or Military (24-hour, leading zero, no separator).",
+      "options": [
+        {
+          "display": "Standard",
+          "value": "Standard"
+        },
+        {
+          "display": "Military",
+          "value": "Military"
+        }
+      ],
+      "default": "Standard"
+    },
+    {
+      "id": "blink",
+      "name": "Blink Separator",
+      "type": "toggle",
+      "desc": "Controls whether the colon between hours and minutes blinks.",
+      "default": true
+    }
+  ],
+  "preview": []
+}

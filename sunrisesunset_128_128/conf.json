@@ -1,0 +1,55 @@
+{
+  "id": "sunrisesunset_128_128",
+  "type": "widget",
+  "name": "Sunrise & Sunset (128x128)",
+  "author": "Alan Fleming",
+  "version": "1.0.3",
+  "description": "Displays sunrise and sunset times for a configurable location.",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [
+    {
+      "id": "location",
+      "name": "Location",
+      "type": "location",
+      "desc": "Location for which to display the sunrise and sunset times.",
+      "default": {
+        "name": "Shenzhen, Guangdong, China",
+        "lat": "22.546",
+        "lng": "114.116",
+        "timezone": "Asia/Shanghai"
+      }
+    },
+    {
+      "id": "items_to_display",
+      "name": "Items to display",
+      "type": "dropdown",
+      "desc": "Choose to show sunrise, sunset, or both.",
+      "options": [
+        {
+          "display": "Sunrise & Sunset",
+          "value": "both"
+        },
+        {
+          "display": "Sunrise",
+          "value": "sunrise"
+        },
+        {
+          "display": "Sunset",
+          "value": "sunset"
+        }
+      ],
+      "default": "both"
+    },
+    {
+      "id": "24_hour",
+      "name": "24 hour clock",
+      "type": "toggle",
+      "desc": "Display the times using a 24 hour clock.",
+      "default": false
+    }
+  ],
+  "preview": []
+}

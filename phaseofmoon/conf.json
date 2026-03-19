@@ -1,0 +1,83 @@
+{
+  "id": "phaseofmoon",
+  "type": "widget",
+  "name": "Phase of Moon",
+  "author": "Alan Fleming",
+  "version": "1.0.3",
+  "description": "Shows the current moon phase with optional clock and drop shadow.",
+  "size": [
+    64,
+    32
+  ],
+  "fields": [
+    {
+      "id": "location",
+      "name": "Location",
+      "type": "location",
+      "desc": "Location for which to display clock time.",
+      "default": {
+        "name": "Shenzhen, Guangdong, China",
+        "lat": "22.546",
+        "lng": "114.116",
+        "timezone": "Asia/Shanghai"
+      }
+    },
+    {
+      "id": "display_text",
+      "name": "Display Text",
+      "type": "dropdown",
+      "desc": "Choose whether the moon phase label is shown and in which language.",
+      "options": [
+        {
+          "display": "Chinese (simplified)",
+          "value": "zh"
+        },
+        {
+          "display": "English",
+          "value": "en"
+        },
+        {
+          "display": "None",
+          "value": "none"
+        }
+      ],
+      "default": "en"
+    },
+    {
+      "id": "time_format",
+      "name": "Time Format",
+      "type": "dropdown",
+      "desc": "Select a clock style to show alongside the moon phase.",
+      "options": [
+        {
+          "display": "No clock",
+          "value": "No clock"
+        },
+        {
+          "display": "12 hour",
+          "value": "12 hour"
+        },
+        {
+          "display": "24 hour",
+          "value": "24 hour"
+        }
+      ],
+      "default": "No clock"
+    },
+    {
+      "id": "blink_time",
+      "name": "Blink Time Separator",
+      "type": "toggle",
+      "desc": "Blink the separator character in the clock (only when a time format is selected).",
+      "default": false
+    },
+    {
+      "id": "has_shadow",
+      "name": "Clock Shadow",
+      "type": "toggle",
+      "desc": "Render a drop shadow behind the clock digits.",
+      "default": false
+    }
+  ],
+  "preview": []
+}

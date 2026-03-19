@@ -1,0 +1,27 @@
+{
+  "id": "daystoxmas",
+  "type": "widget",
+  "name": "Days to Xmas",
+  "author": "Godfrey Systems Web Development",
+  "version": "1.0.4",
+  "description": "Display a countdown of days left til Christmas Day.",
+  "size": [
+    64,
+    32
+  ],
+  "fields": [
+    {
+      "id": "location",
+      "name": "Location",
+      "type": "location",
+      "desc": "Location for which to display the countdown date.",
+      "default": {
+        "name": "Shenzhen, Guangdong, China",
+        "lat": "22.546",
+        "lng": "114.116",
+        "timezone": "Asia/Shanghai"
+      }
+    }
+  ],
+  "preview": []
+}

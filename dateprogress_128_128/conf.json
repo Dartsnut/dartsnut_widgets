@@ -1,0 +1,299 @@
+{
+  "id": "dateprogress_128_128",
+  "type": "widget",
+  "name": "Date Progress (128x128)",
+  "author": "possan",
+  "version": "1.0.1",
+  "description": "Shows todays date as colorful progressbars, you can show the progress of the current second, minute, hour, day, month and year.",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [
+    {
+      "id": "location",
+      "name": "Location",
+      "type": "location",
+      "desc": "Location for which to display time.",
+      "default": {
+        "name": "Hongkong",
+        "lat": 22.302711,
+        "lng": 114.177216,
+        "timezone": "Asia/Hong_Kong"
+      }
+    },
+    {
+      "id": "show_labels",
+      "name": "Show labels",
+      "type": "toggle",
+      "desc": "Whether to show labels next to the progress bars.",
+      "default": true
+    },
+    {
+      "id": "show_values",
+      "name": "Show percentages",
+      "type": "toggle",
+      "desc": "Whether to show percentages next to the progress bars.",
+      "default": true
+    },
+    {
+      "id": "color_second",
+      "name": "Second progress color",
+      "type": "dropdown",
+      "desc": "The color of the second progress bar.",
+      "options": [
+        {
+          "display": "White",
+          "value": "#fff"
+        },
+        {
+          "display": "Red",
+          "value": "#f00"
+        },
+        {
+          "display": "Green",
+          "value": "#0f0"
+        },
+        {
+          "display": "Blue",
+          "value": "#00f"
+        },
+        {
+          "display": "Yellow",
+          "value": "#ff0"
+        },
+        {
+          "display": "Cyan",
+          "value": "#0ff"
+        },
+        {
+          "display": "Magenta",
+          "value": "#f0f"
+        }
+      ],
+      "default": "#f0f"
+    },
+    {
+      "id": "color_minute",
+      "name": "Minute progress color",
+      "type": "dropdown",
+      "desc": "The color of the minute progress bar.",
+      "options": [
+        {
+          "display": "White",
+          "value": "#fff"
+        },
+        {
+          "display": "Red",
+          "value": "#f00"
+        },
+        {
+          "display": "Green",
+          "value": "#0f0"
+        },
+        {
+          "display": "Blue",
+          "value": "#00f"
+        },
+        {
+          "display": "Yellow",
+          "value": "#ff0"
+        },
+        {
+          "display": "Cyan",
+          "value": "#0ff"
+        },
+        {
+          "display": "Magenta",
+          "value": "#f0f"
+        }
+      ],
+      "default": "#0ff"
+    },
+    {
+      "id": "color_hour",
+      "name": "Hour progress color",
+      "type": "dropdown",
+      "desc": "The color of the hour progress bar.",
+      "options": [
+        {
+          "display": "White",
+          "value": "#fff"
+        },
+        {
+          "display": "Red",
+          "value": "#f00"
+        },
+        {
+          "display": "Green",
+          "value": "#0f0"
+        },
+        {
+          "display": "Blue",
+          "value": "#00f"
+        },
+        {
+          "display": "Yellow",
+          "value": "#ff0"
+        },
+        {
+          "display": "Cyan",
+          "value": "#0ff"
+        },
+        {
+          "display": "Magenta",
+          "value": "#f0f"
+        }
+      ],
+      "default": "#ff0"
+    },
+    {
+      "id": "color_year",
+      "name": "Year progress color",
+      "type": "dropdown",
+      "desc": "The color of the year progress bar.",
+      "options": [
+        {
+          "display": "White",
+          "value": "#fff"
+        },
+        {
+          "display": "Red",
+          "value": "#f00"
+        },
+        {
+          "display": "Green",
+          "value": "#0f0"
+        },
+        {
+          "display": "Blue",
+          "value": "#00f"
+        },
+        {
+          "display": "Yellow",
+          "value": "#ff0"
+        },
+        {
+          "display": "Cyan",
+          "value": "#0ff"
+        },
+        {
+          "display": "Magenta",
+          "value": "#f0f"
+        }
+      ],
+      "default": "#0ff"
+    },
+    {
+      "id": "color_month",
+      "name": "Month progress color",
+      "type": "dropdown",
+      "desc": "The color of the month progress bar.",
+      "options": [
+        {
+          "display": "White",
+          "value": "#fff"
+        },
+        {
+          "display": "Red",
+          "value": "#f00"
+        },
+        {
+          "display": "Green",
+          "value": "#0f0"
+        },
+        {
+          "display": "Blue",
+          "value": "#00f"
+        },
+        {
+          "display": "Yellow",
+          "value": "#ff0"
+        },
+        {
+          "display": "Cyan",
+          "value": "#0ff"
+        },
+        {
+          "display": "Magenta",
+          "value": "#f0f"
+        }
+      ],
+      "default": "#0f0"
+    },
+    {
+      "id": "color_day",
+      "name": "Day progress color",
+      "type": "dropdown",
+      "desc": "The color of the day progress bar.",
+      "options": [
+        {
+          "display": "White",
+          "value": "#fff"
+        },
+        {
+          "display": "Red",
+          "value": "#f00"
+        },
+        {
+          "display": "Green",
+          "value": "#0f0"
+        },
+        {
+          "display": "Blue",
+          "value": "#00f"
+        },
+        {
+          "display": "Yellow",
+          "value": "#ff0"
+        },
+        {
+          "display": "Cyan",
+          "value": "#0ff"
+        },
+        {
+          "display": "Magenta",
+          "value": "#f0f"
+        }
+      ],
+      "default": "#f00"
+    },
+    {
+      "id": "start_hour",
+      "name": "Day progress start time (hour)",
+      "type": "number",
+      "desc": "The start time of the day progress bar (hour).",
+      "min": 0,
+      "max": 23,
+      "default": 0
+    },
+    {
+      "id": "start_minute",
+      "name": "Day progress start time (minute)",
+      "type": "number",
+      "desc": "The start time of the day progress bar (minute).",
+      "min": 0,
+      "max": 59,
+      "default": 0
+    },
+    {
+      "id": "end_hour",
+      "name": "Day progress end time (hour)",
+      "type": "number",
+      "desc": "The end time of the day progress bar (hour).",
+      "min": 0,
+      "max": 23,
+      "default": 0
+    },
+    {
+      "id": "end_minute",
+      "name": "Day progress end time (minute)",
+      "type": "number",
+      "desc": "The end time of the day progress bar (minute).",
+      "min": 0,
+      "max": 59,
+      "default": 0
+    }
+  ],
+  "preview": []
+}

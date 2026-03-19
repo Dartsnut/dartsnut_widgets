@@ -1,0 +1,27 @@
+{
+  "id": "simple_clock_128_128",
+  "type": "widget",
+  "name": "Simple Clock",
+  "author": "Dartsnut Team",
+  "version": "1.0.3",
+  "description": "A simple clock widget, user can set a city name to show the local time",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [
+    {
+      "id": "city",
+      "name": "City",
+      "type": "location",
+      "desc": "Location for which to display local time.",
+      "default": {
+        "name": "Shenzhen, Guangdong, China",
+        "lat": "22.546",
+        "lng": "114.116",
+        "timezone": "Asia/Shanghai"
+      }
+    }
+  ],
+  "preview": []
+}
