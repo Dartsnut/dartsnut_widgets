@@ -1,0 +1,86 @@
+{
+  "id": "chessstream",
+  "type": "widget",
+  "name": "Chess Live Stream",
+  "author": "Dartsnut team",
+  "version": "0.1.0",
+  "description": "A widget that displays a live stream of a chess game from lichess.org.",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [
+    {
+      "name": "channel",
+      "type": "select",
+      "label": "TV Channel",
+      "default": "best",
+      "options": [
+        {
+          "value": "antichess",
+          "label": "Antichess"
+        },
+        {
+          "value": "atomic",
+          "label": "Atomic"
+        },
+        {
+          "value": "best",
+          "label": "Best Game"
+        },
+        {
+          "value": "blitz",
+          "label": "Blitz"
+        },
+        {
+          "value": "bot",
+          "label": "Bot"
+        },
+        {
+          "value": "bullet",
+          "label": "Bullet"
+        },
+        {
+          "value": "chess960",
+          "label": "Chess960"
+        },
+        {
+          "value": "classical",
+          "label": "Classical"
+        },
+        {
+          "value": "computer",
+          "label": "Computer"
+        },
+        {
+          "value": "crazyhouse",
+          "label": "Crazyhouse"
+        },
+        {
+          "value": "horde",
+          "label": "Horde"
+        },
+        {
+          "value": "kingOfTheHill",
+          "label": "King of the Hill"
+        },
+        {
+          "value": "racingKings",
+          "label": "Racing Kings"
+        },
+        {
+          "value": "rapid",
+          "label": "Rapid"
+        },
+        {
+          "value": "threeCheck",
+          "label": "Three Check"
+        },
+        {
+          "value": "ultrabullet",
+          "label": "Ultra Bullet"
+        }
+      ]
+    }
+  ]
+}

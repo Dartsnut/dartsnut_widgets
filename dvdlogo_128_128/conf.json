@@ -1,0 +1,14 @@
+{
+  "id": "dvdlogo_128_128",
+  "type": "widget",
+  "name": "DVD Logo (128x128)",
+  "author": "Mack Ward",
+  "version": "1.0.1",
+  "description": "A screensaver from before the streaming era. Will it hit the corner this time?",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [],
+  "preview": []
+}

@@ -1,0 +1,269 @@
+{
+  "id": "nhlscores",
+  "type": "widget",
+  "name": "NHL Scores",
+  "author": "LunchBox8484",
+  "version": "1.0.2",
+  "description": "Displays live, upcoming, and recently finished NHL scores with customizable layouts.",
+  "size": [
+    64,
+    32
+  ],
+  "fields": [
+    {
+      "id": "location",
+      "name": "Location",
+      "type": "location",
+      "desc": "Timezone used when showing the clock option at the top of the widget.",
+      "default": {
+        "name": "Hongkong",
+        "lat": 22.302711,
+        "lng": 114.177216,
+        "timezone": "Asia/Hong_Kong"
+      }
+    },
+    {
+      "id": "selectedTeam",
+      "name": "Team Focus",
+      "type": "dropdown",
+      "desc": "Limit the carousel to a specific franchise or show every NHL matchup.",
+      "options": [
+        {
+          "display": "All Teams",
+          "value": "all"
+        },
+        {
+          "display": "Anaheim Ducks",
+          "value": "ANA"
+        },
+        {
+          "display": "Boston Bruins",
+          "value": "BOS"
+        },
+        {
+          "display": "Buffalo Sabres",
+          "value": "BUF"
+        },
+        {
+          "display": "Calgary Flames",
+          "value": "CGY"
+        },
+        {
+          "display": "Carolina Hurricanes",
+          "value": "CAR"
+        },
+        {
+          "display": "Chicago Blackhawks",
+          "value": "CHI"
+        },
+        {
+          "display": "Colorado Avalanche",
+          "value": "COL"
+        },
+        {
+          "display": "Columbus Blue Jackets",
+          "value": "CBJ"
+        },
+        {
+          "display": "Dallas Stars",
+          "value": "DAL"
+        },
+        {
+          "display": "Detroit Red Wings",
+          "value": "DET"
+        },
+        {
+          "display": "Edmonton Oilers",
+          "value": "EDM"
+        },
+        {
+          "display": "Florida Panthers",
+          "value": "FLA"
+        },
+        {
+          "display": "Los Angeles Kings",
+          "value": "LA"
+        },
+        {
+          "display": "Minnesota Wild",
+          "value": "MIN"
+        },
+        {
+          "display": "Montreal Canadiens",
+          "value": "MTL"
+        },
+        {
+          "display": "Nashville Predators",
+          "value": "NSH"
+        },
+        {
+          "display": "New Jersey Devils",
+          "value": "NJ"
+        },
+        {
+          "display": "New York Islanders",
+          "value": "NYI"
+        },
+        {
+          "display": "New York Rangers",
+          "value": "NYR"
+        },
+        {
+          "display": "Ottawa Senators",
+          "value": "OTT"
+        },
+        {
+          "display": "Philadelphia Flyers",
+          "value": "PHI"
+        },
+        {
+          "display": "Pittsburgh Penguins",
+          "value": "PIT"
+        },
+        {
+          "display": "San Jose Sharks",
+          "value": "SJ"
+        },
+        {
+          "display": "Seattle Kraken",
+          "value": "SEA"
+        },
+        {
+          "display": "St. Louis Blues",
+          "value": "STL"
+        },
+        {
+          "display": "Tampa Bay Lightning",
+          "value": "TB"
+        },
+        {
+          "display": "Toronto Maple Leafs",
+          "value": "TOR"
+        },
+        {
+          "display": "Utah Hockey Club",
+          "value": "UTAH"
+        },
+        {
+          "display": "Vancouver Canucks",
+          "value": "VAN"
+        },
+        {
+          "display": "Vegas Golden Knights",
+          "value": "VGK"
+        },
+        {
+          "display": "Washington Capitals",
+          "value": "WSH"
+        },
+        {
+          "display": "Winnipeg Jets",
+          "value": "WPG"
+        }
+      ],
+      "default": "all"
+    },
+    {
+      "id": "rotationSpeed",
+      "name": "Rotation Speed",
+      "type": "number",
+      "desc": "How long (in seconds) each game stays on screen before advancing.",
+      "min": 3,
+      "max": 15,
+      "default": 5
+    },
+    {
+      "id": "displayType",
+      "name": "Display Style",
+      "type": "dropdown",
+      "desc": "Choose the visual treatment for the score rows.",
+      "options": [
+        {
+          "display": "Team Colors",
+          "value": "colors"
+        },
+        {
+          "display": "Black",
+          "value": "black"
+        }
+      ],
+      "default": "colors"
+    },
+    {
+      "id": "pregameDisplay",
+      "name": "Pre-Game Display",
+      "type": "dropdown",
+      "desc": "What to show for games that have not started yet.",
+      "options": [
+        {
+          "display": "Team Record",
+          "value": "record"
+        },
+        {
+          "display": "Gambling Odds",
+          "value": "odds"
+        },
+        {
+          "display": "Nothing",
+          "value": "nothing"
+        }
+      ],
+      "default": "record"
+    },
+    {
+      "id": "displayTop",
+      "name": "Top Display",
+      "type": "dropdown",
+      "desc": "Pick what appears on the header row.",
+      "options": [
+        {
+          "display": "League Name",
+          "value": "league"
+        },
+        {
+          "display": "Current Time",
+          "value": "time"
+        },
+        {
+          "display": "Game Info Only",
+          "value": "gameinfo"
+        }
+      ],
+      "default": "league"
+    },
+    {
+      "id": "displayTimeColor",
+      "name": "Top Display Color",
+      "type": "dropdown",
+      "desc": "Accent color for the header text.",
+      "options": [
+        {
+          "display": "White",
+          "value": "#FFF"
+        },
+        {
+          "display": "Yellow",
+          "value": "#FF0"
+        },
+        {
+          "display": "Red",
+          "value": "#F00"
+        },
+        {
+          "display": "Blue",
+          "value": "#00F"
+        },
+        {
+          "display": "Green",
+          "value": "#0F0"
+        },
+        {
+          "display": "Orange",
+          "value": "#FFA500"
+        }
+      ],
+      "default": "#FFA500"
+    }
+  ],
+  "preview": []
+}

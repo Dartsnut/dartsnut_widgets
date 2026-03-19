@@ -1,0 +1,89 @@
+{
+  "id": "digitalrain_128_128",
+  "type": "widget",
+  "name": "Digital Rain (128x128)",
+  "author": "Henry So, Jr.",
+  "version": "1.1.2",
+  "description": "Generates an animation loop of falling code similar to that from the Matrix movie. A new sequence every 30 minutes.",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [
+    {
+      "id": "color",
+      "name": "Color",
+      "type": "dropdown",
+      "desc": "The color to use for the rain.",
+      "options": [
+        {
+          "display": "random",
+          "value": "random"
+        },
+        {
+          "display": "random-mono",
+          "value": "random-mono"
+        },
+        {
+          "display": "blue",
+          "value": "blue"
+        },
+        {
+          "display": "green",
+          "value": "green"
+        },
+        {
+          "display": "cyan",
+          "value": "cyan"
+        },
+        {
+          "display": "red",
+          "value": "red"
+        },
+        {
+          "display": "magenta",
+          "value": "magenta"
+        },
+        {
+          "display": "yellow",
+          "value": "yellow"
+        },
+        {
+          "display": "multicolor",
+          "value": "multicolor"
+        }
+      ],
+      "default": "green"
+    },
+    {
+      "id": "char_size",
+      "name": "Character Size",
+      "type": "dropdown",
+      "desc": "The character size for the rain.",
+      "options": [
+        {
+          "display": "normal",
+          "value": "normal"
+        },
+        {
+          "display": "small",
+          "value": "small"
+        },
+        {
+          "display": "smaller",
+          "value": "smaller"
+        },
+        {
+          "display": "tiny",
+          "value": "tiny"
+        },
+        {
+          "display": "tinier",
+          "value": "tinier"
+        }
+      ],
+      "default": "normal"
+    }
+  ],
+  "preview": []
+}

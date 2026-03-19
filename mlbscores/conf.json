@@ -1,0 +1,261 @@
+{
+  "id": "mlbscores",
+  "type": "widget",
+  "name": "MLB Scores",
+  "author": "LunchBox8484",
+  "version": "1.0.2",
+  "description": "Displays live, upcoming, and recently finished MLB scores with customizable layouts.",
+  "size": [
+    64,
+    32
+  ],
+  "fields": [
+    {
+      "id": "location",
+      "name": "Location",
+      "type": "location",
+      "desc": "Location for which to display time.",
+      "default": {
+        "name": "Hongkong",
+        "lat": 22.302711,
+        "lng": 114.177216,
+        "timezone": "Asia/Hong_Kong"
+      }
+    },
+    {
+      "id": "selectedTeam",
+      "name": "Team Focus",
+      "type": "dropdown",
+      "desc": "Only show scores for selected team.",
+      "options": [
+        {
+          "display": "All Teams",
+          "value": "all"
+        },
+        {
+          "display": "Arizona Diamondbacks",
+          "value": "ARI"
+        },
+        {
+          "display": "Athletics",
+          "value": "ATH"
+        },
+        {
+          "display": "Atlanta Braves",
+          "value": "ATL"
+        },
+        {
+          "display": "Baltimore Orioles",
+          "value": "BAL"
+        },
+        {
+          "display": "Boston Red Sox",
+          "value": "BOS"
+        },
+        {
+          "display": "Chicago Cubs",
+          "value": "CHC"
+        },
+        {
+          "display": "Chicago White Sox",
+          "value": "CHW"
+        },
+        {
+          "display": "Cincinnati Reds",
+          "value": "CIN"
+        },
+        {
+          "display": "Cleveland Guardians",
+          "value": "CLE"
+        },
+        {
+          "display": "Colorado Rockies",
+          "value": "COL"
+        },
+        {
+          "display": "Detroit Tigers",
+          "value": "DET"
+        },
+        {
+          "display": "Houston Astros",
+          "value": "HOU"
+        },
+        {
+          "display": "Kansas City Royals",
+          "value": "KC"
+        },
+        {
+          "display": "Los Angeles Angels",
+          "value": "LAA"
+        },
+        {
+          "display": "Los Angeles Dodgers",
+          "value": "LAD"
+        },
+        {
+          "display": "Miami Marlins",
+          "value": "MIA"
+        },
+        {
+          "display": "Milwaukee Brewers",
+          "value": "MIL"
+        },
+        {
+          "display": "Minnesota Twins",
+          "value": "MIN"
+        },
+        {
+          "display": "New York Mets",
+          "value": "NYM"
+        },
+        {
+          "display": "New York Yankees",
+          "value": "NYY"
+        },
+        {
+          "display": "Philadelphia Phillies",
+          "value": "PHI"
+        },
+        {
+          "display": "Pittsburgh Pirates",
+          "value": "PIT"
+        },
+        {
+          "display": "San Diego Padres",
+          "value": "SD"
+        },
+        {
+          "display": "San Francisco Giants",
+          "value": "SF"
+        },
+        {
+          "display": "Seattle Mariners",
+          "value": "SEA"
+        },
+        {
+          "display": "St. Louis Cardinals",
+          "value": "STL"
+        },
+        {
+          "display": "Tampa Bay Rays",
+          "value": "TB"
+        },
+        {
+          "display": "Texas Rangers",
+          "value": "TEX"
+        },
+        {
+          "display": "Toronto Blue Jays",
+          "value": "TOR"
+        },
+        {
+          "display": "Washington Nationals",
+          "value": "WSH"
+        }
+      ],
+      "default": "all"
+    },
+    {
+      "id": "rotationSpeed",
+      "name": "Rotation Speed",
+      "type": "number",
+      "desc": "Amount of seconds each score is displayed.",
+      "min": 3,
+      "max": 15,
+      "default": 5
+    },
+    {
+      "id": "displayType",
+      "name": "Display Type",
+      "type": "dropdown",
+      "desc": "Style of how the scores are displayed.",
+      "options": [
+        {
+          "display": "Team Colors",
+          "value": "colors"
+        },
+        {
+          "display": "Black",
+          "value": "black"
+        }
+      ],
+      "default": "colors"
+    },
+    {
+      "id": "pregameDisplay",
+      "name": "Pre-Game",
+      "type": "dropdown",
+      "desc": "What to display in the score area if the game hasn't started.",
+      "options": [
+        {
+          "display": "Team Record",
+          "value": "record"
+        },
+        {
+          "display": "Gambling Odds",
+          "value": "odds"
+        },
+        {
+          "display": "Nothing",
+          "value": "nothing"
+        }
+      ],
+      "default": "record"
+    },
+    {
+      "id": "displayTop",
+      "name": "Top Display",
+      "type": "dropdown",
+      "desc": "A toggle of what to display on the top shelf.",
+      "options": [
+        {
+          "display": "League Name",
+          "value": "league"
+        },
+        {
+          "display": "Current Time",
+          "value": "time"
+        },
+        {
+          "display": "Game Info Only",
+          "value": "gameinfo"
+        }
+      ],
+      "default": "league"
+    },
+    {
+      "id": "displayTimeColor",
+      "name": "Top Display Color",
+      "type": "dropdown",
+      "desc": "Select which color you want the top display to be.",
+      "options": [
+        {
+          "display": "White",
+          "value": "#FFF"
+        },
+        {
+          "display": "Yellow",
+          "value": "#FF0"
+        },
+        {
+          "display": "Red",
+          "value": "#F00"
+        },
+        {
+          "display": "Blue",
+          "value": "#00F"
+        },
+        {
+          "display": "Green",
+          "value": "#0F0"
+        },
+        {
+          "display": "Orange",
+          "value": "#FFA500"
+        }
+      ],
+      "default": "#FFA500"
+    }
+  ],
+  "preview": []
+}

@@ -1,0 +1,112 @@
+{
+  "id": "fishtank",
+  "type": "widget",
+  "name": "Fish Tank",
+  "author": "Dartsnut team",
+  "version": "0.1.0",
+  "description": "Shows a fish tank with a fish swimming around",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [
+    {
+      "id": "background",
+      "name": "Background",
+      "type": "dropdown",
+      "desc": "Select the background type for the fish tank (1-5).",
+      "options": [
+        {
+          "display": "Background 1",
+          "value": "1"
+        },
+        {
+          "display": "Background 2",
+          "value": "2"
+        },
+        {
+          "display": "Background 3",
+          "value": "3"
+        },
+        {
+          "display": "Background 4",
+          "value": "4"
+        },
+        {
+          "display": "Background 5",
+          "value": "5"
+        }
+      ],
+      "default": "1"
+    },
+    {
+      "id": "floor_tile",
+      "name": "Floor Tile",
+      "type": "dropdown",
+      "desc": "Select the floor tile pattern for the fish tank (1-15).",
+      "options": [
+        {
+          "display": "Tile 1",
+          "value": "1"
+        },
+        {
+          "display": "Tile 2",
+          "value": "2"
+        },
+        {
+          "display": "Tile 3",
+          "value": "3"
+        },
+        {
+          "display": "Tile 4",
+          "value": "4"
+        },
+        {
+          "display": "Tile 5",
+          "value": "5"
+        },
+        {
+          "display": "Tile 6",
+          "value": "6"
+        },
+        {
+          "display": "Tile 7",
+          "value": "7"
+        },
+        {
+          "display": "Tile 8",
+          "value": "8"
+        },
+        {
+          "display": "Tile 9",
+          "value": "9"
+        },
+        {
+          "display": "Tile 10",
+          "value": "10"
+        },
+        {
+          "display": "Tile 11",
+          "value": "11"
+        },
+        {
+          "display": "Tile 12",
+          "value": "12"
+        },
+        {
+          "display": "Tile 13",
+          "value": "13"
+        },
+        {
+          "display": "Tile 14",
+          "value": "14"
+        },
+        {
+          "display": "Tile 15",
+          "value": "15"
+        }
+      ],
+      "default": "1"
+    }
+  ]
+}

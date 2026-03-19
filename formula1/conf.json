@@ -1,0 +1,53 @@
+{
+  "id": "formula1",
+  "type": "widget",
+  "name": "Formula 1",
+  "author": "AmillionAir",
+  "version": "1.0.2",
+  "description": "Shows time, date and location of next F1 race, or constructor/driver standings.",
+  "size": [
+    64,
+    32
+  ],
+  "fields": [
+    {
+      "id": "F1_Information",
+      "name": "F1 Information",
+      "type": "dropdown",
+      "desc": "Select which info you want",
+      "icon": "flagCheckered",
+      "options": [
+        {
+          "display": "Next Race Information",
+          "value": "NRI"
+        },
+        {
+          "display": "Constructor Standings",
+          "value": "CS"
+        },
+        {
+          "display": "Driver Standings",
+          "value": "DS"
+        }
+      ],
+      "default": "NRI"
+    },
+    {
+      "id": "time_24",
+      "name": "24 hour format",
+      "type": "toggle",
+      "desc": "Display the time in 24 hour format (only for Next Race Information).",
+      "icon": "clock",
+      "default": true
+    },
+    {
+      "id": "date_us",
+      "name": "US Date format",
+      "type": "toggle",
+      "desc": "Display the date in US format (only for Next Race Information).",
+      "icon": "calendarDays",
+      "default": false
+    }
+  ],
+  "preview": []
+}

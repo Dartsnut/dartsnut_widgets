@@ -1,0 +1,22 @@
+{
+  "id": "simple_letter_128_128",
+  "type": "widget",
+  "name": "Simple Letter",
+  "author": "Dartsnut Team",
+  "version": "1.0.2",
+  "description": "A simple letter widget, user can input any text to display.",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [
+    {
+      "id": "main_text",
+      "name": "Message Text",
+      "type": "text",
+      "desc": "The text to be displayed on the screen. Supports multiple lines. Automatic scrolling if too long.",
+      "default": ""
+    }
+  ],
+  "preview": []
+}

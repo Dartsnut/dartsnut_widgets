@@ -1,0 +1,225 @@
+{
+  "id": "eplscores_128_128",
+  "type": "widget",
+  "name": "EPL Scores (128x128)",
+  "author": "mabroadfo1027",
+  "version": "1.0.8",
+  "description": "Displays live, upcoming, and recently finished EPL scores with customizable layouts. Shows 2 games simultaneously (4 teams).",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [
+    {
+      "id": "location",
+      "name": "Location",
+      "type": "location",
+      "desc": "Location for which to display time.",
+      "default": {
+        "name": "Brooklyn, NY, USA",
+        "lat": 40.6781784,
+        "lng": -73.9441579,
+        "timezone": "America/New_York"
+      }
+    },
+    {
+      "id": "selectedTeam",
+      "name": "Team Focus",
+      "type": "dropdown",
+      "desc": "Only show scores for selected team.",
+      "options": [
+        {
+          "display": "All Teams",
+          "value": "all"
+        },
+        {
+          "display": "AFC Bournemouth",
+          "value": "BOU"
+        },
+        {
+          "display": "Arsenal",
+          "value": "ARS"
+        },
+        {
+          "display": "Aston Villa",
+          "value": "AVL"
+        },
+        {
+          "display": "Brentford",
+          "value": "BRE"
+        },
+        {
+          "display": "Brighton & Hove Albion",
+          "value": "BHA"
+        },
+        {
+          "display": "Chelsea",
+          "value": "CHE"
+        },
+        {
+          "display": "Crystal Palace",
+          "value": "CRY"
+        },
+        {
+          "display": "Everton",
+          "value": "EVE"
+        },
+        {
+          "display": "Fulham",
+          "value": "FUL"
+        },
+        {
+          "display": "Leeds United",
+          "value": "LEE"
+        },
+        {
+          "display": "Leicester City",
+          "value": "LEI"
+        },
+        {
+          "display": "Liverpool",
+          "value": "LIV"
+        },
+        {
+          "display": "Manchester City",
+          "value": "MNC"
+        },
+        {
+          "display": "Manchester United",
+          "value": "MAN"
+        },
+        {
+          "display": "Newcastle United",
+          "value": "NEW"
+        },
+        {
+          "display": "Nottingham Forest",
+          "value": "NFO"
+        },
+        {
+          "display": "Southampton",
+          "value": "SOU"
+        },
+        {
+          "display": "Tottenham Hotspur",
+          "value": "TOT"
+        },
+        {
+          "display": "West Ham United",
+          "value": "WHU"
+        },
+        {
+          "display": "Wolverhampton Wanderers",
+          "value": "WOL"
+        }
+      ],
+      "default": "all"
+    },
+    {
+      "id": "rotationSpeed",
+      "name": "Rotation Speed",
+      "type": "number",
+      "desc": "Amount of seconds each score is displayed.",
+      "min": 3,
+      "max": 15,
+      "default": 5
+    },
+    {
+      "id": "displayType",
+      "name": "Display Type",
+      "type": "dropdown",
+      "desc": "Style of how the scores are displayed.",
+      "options": [
+        {
+          "display": "Team Colors",
+          "value": "colors"
+        },
+        {
+          "display": "Black",
+          "value": "black"
+        }
+      ],
+      "default": "colors"
+    },
+    {
+      "id": "pregameDisplay",
+      "name": "Pre-Game",
+      "type": "dropdown",
+      "desc": "What to display in the score area if the game hasn't started.",
+      "options": [
+        {
+          "display": "Team Record",
+          "value": "record"
+        },
+        {
+          "display": "Form",
+          "value": "form"
+        },
+        {
+          "display": "Gambling Odds",
+          "value": "odds"
+        },
+        {
+          "display": "Nothing",
+          "value": "nothing"
+        }
+      ],
+      "default": "record"
+    },
+    {
+      "id": "displayTop",
+      "name": "Top Display",
+      "type": "dropdown",
+      "desc": "A toggle of what to display on the top shelf.",
+      "options": [
+        {
+          "display": "League Name",
+          "value": "league"
+        },
+        {
+          "display": "Current Time",
+          "value": "time"
+        },
+        {
+          "display": "Game Info Only",
+          "value": "gameinfo"
+        }
+      ],
+      "default": "league"
+    },
+    {
+      "id": "displayTimeColor",
+      "name": "Top Display Color",
+      "type": "dropdown",
+      "desc": "Select which color you want the top display to be.",
+      "options": [
+        {
+          "display": "White",
+          "value": "#FFF"
+        },
+        {
+          "display": "Yellow",
+          "value": "#FF0"
+        },
+        {
+          "display": "Red",
+          "value": "#F00"
+        },
+        {
+          "display": "Blue",
+          "value": "#00F"
+        },
+        {
+          "display": "Green",
+          "value": "#0F0"
+        },
+        {
+          "display": "Orange",
+          "value": "#FFA500"
+        }
+      ],
+      "default": "#FFA500"
+    }
+  ],
+  "preview": []
+}

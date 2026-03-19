@@ -1,0 +1,37 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+.env
+.venv/
+venv/
+.python-version
+
+.mypy_cache/
+.pytest_cache/
+
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Build & tooling
+dist/
+build/
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+**/crypto_cache_*.json
+**/weather_cache_*.json

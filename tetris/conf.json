@@ -1,0 +1,77 @@
+{
+  "id": "tetris",
+  "type": "widget",
+  "name": "Tetris",
+  "author": "Dartsnut",
+  "version": "1.0.3",
+  "description": "An automatic Tetris game animation with time display at the bottom.",
+  "size": [
+    128,
+    128
+  ],
+  "fields": [
+    {
+      "id": "location",
+      "name": "Location",
+      "type": "location",
+      "desc": "Location for which to display time at the bottom.",
+      "default": {
+        "name": "Shenzhen, Guangdong, China",
+        "lat": "22.546",
+        "lng": "114.116",
+        "timezone": "Asia/Shanghai"
+      }
+    },
+    {
+      "id": "timeFormat",
+      "name": "Time Format",
+      "type": "dropdown",
+      "desc": "Select the format for displaying time at the bottom.",
+      "options": [
+        {
+          "display": "HH:MM (24-hour)",
+          "value": "HH:MM"
+        },
+        {
+          "display": "HH:MM AM/PM (12-hour)",
+          "value": "HH:MM AM/PM"
+        },
+        {
+          "display": "HH:MM:SS (with seconds)",
+          "value": "HH:MM:SS"
+        }
+      ],
+      "default": "HH:MM"
+    },
+    {
+      "id": "dropSpeed",
+      "name": "Drop Speed",
+      "type": "dropdown",
+      "desc": "Select how long it takes for a piece to fall from top to bottom.",
+      "options": [
+        {
+          "display": "Very Fast (0.5s)",
+          "value": "0.5"
+        },
+        {
+          "display": "Fast (0.75s)",
+          "value": "0.75"
+        },
+        {
+          "display": "Normal (1.0s)",
+          "value": "1.0"
+        },
+        {
+          "display": "Slow (1.5s)",
+          "value": "1.5"
+        },
+        {
+          "display": "Very Slow (2.0s)",
+          "value": "2.0"
+        }
+      ],
+      "default": "1.0"
+    }
+  ],
+  "preview": []
+}

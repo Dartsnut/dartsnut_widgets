@@ -1,0 +1,261 @@
+{
+  "id": "nbascores",
+  "type": "widget",
+  "name": "NBA Scores",
+  "author": "LunchBox8484",
+  "version": "1.0.2",
+  "description": "Displays live, upcoming, and recently finished NBA scores with customizable layouts.",
+  "size": [
+    64,
+    32
+  ],
+  "fields": [
+    {
+      "id": "location",
+      "name": "Location",
+      "type": "location",
+      "desc": "Location for which to display time.",
+      "default": {
+        "name": "Hongkong",
+        "lat": 22.302711,
+        "lng": 114.177216,
+        "timezone": "Asia/Hong_Kong"
+      }
+    },
+    {
+      "id": "selectedTeam",
+      "name": "Team Focus",
+      "type": "dropdown",
+      "desc": "Only show scores for selected team.",
+      "options": [
+        {
+          "display": "All Teams",
+          "value": "all"
+        },
+        {
+          "display": "Atlanta Hawks",
+          "value": "ATL"
+        },
+        {
+          "display": "Boston Celtics",
+          "value": "BOS"
+        },
+        {
+          "display": "Brooklyn Nets",
+          "value": "BKN"
+        },
+        {
+          "display": "Charlotte Hornets",
+          "value": "CHA"
+        },
+        {
+          "display": "Chicago Bulls",
+          "value": "CHI"
+        },
+        {
+          "display": "Cleveland Cavaliers",
+          "value": "CLE"
+        },
+        {
+          "display": "Dallas Mavericks",
+          "value": "DAL"
+        },
+        {
+          "display": "Denver Nuggets",
+          "value": "DEN"
+        },
+        {
+          "display": "Detroit Pistons",
+          "value": "DET"
+        },
+        {
+          "display": "Golden State Warriors",
+          "value": "GS"
+        },
+        {
+          "display": "Houston Rockets",
+          "value": "HOU"
+        },
+        {
+          "display": "Indiana Pacers",
+          "value": "IND"
+        },
+        {
+          "display": "LA Clippers",
+          "value": "LAC"
+        },
+        {
+          "display": "Los Angeles Lakers",
+          "value": "LAL"
+        },
+        {
+          "display": "Memphis Grizzlies",
+          "value": "MEM"
+        },
+        {
+          "display": "Miami Heat",
+          "value": "MIA"
+        },
+        {
+          "display": "Milwaukee Bucks",
+          "value": "MIL"
+        },
+        {
+          "display": "Minnesota Timberwolves",
+          "value": "MIN"
+        },
+        {
+          "display": "New Orleans Pelicans",
+          "value": "NO"
+        },
+        {
+          "display": "New York Knicks",
+          "value": "NY"
+        },
+        {
+          "display": "Oklahoma City Thunder",
+          "value": "OKC"
+        },
+        {
+          "display": "Orlando Magic",
+          "value": "ORL"
+        },
+        {
+          "display": "Philadelphia 76ers",
+          "value": "PHI"
+        },
+        {
+          "display": "Phoenix Suns",
+          "value": "PHX"
+        },
+        {
+          "display": "Portland Trail Blazers",
+          "value": "POR"
+        },
+        {
+          "display": "Sacramento Kings",
+          "value": "SAC"
+        },
+        {
+          "display": "San Antonio Spurs",
+          "value": "SA"
+        },
+        {
+          "display": "Toronto Raptors",
+          "value": "TOR"
+        },
+        {
+          "display": "Utah Jazz",
+          "value": "UTAH"
+        },
+        {
+          "display": "Washington Wizards",
+          "value": "WSH"
+        }
+      ],
+      "default": "all"
+    },
+    {
+      "id": "rotationSpeed",
+      "name": "Rotation Speed",
+      "type": "number",
+      "desc": "Amount of seconds each score is displayed.",
+      "min": 3,
+      "max": 15,
+      "default": 5
+    },
+    {
+      "id": "displayType",
+      "name": "Display Type",
+      "type": "dropdown",
+      "desc": "Style of how the scores are displayed.",
+      "options": [
+        {
+          "display": "Team Colors",
+          "value": "colors"
+        },
+        {
+          "display": "Black",
+          "value": "black"
+        }
+      ],
+      "default": "colors"
+    },
+    {
+      "id": "pregameDisplay",
+      "name": "Pre-Game",
+      "type": "dropdown",
+      "desc": "What to display in the score area if the game hasn't started.",
+      "options": [
+        {
+          "display": "Team Record",
+          "value": "record"
+        },
+        {
+          "display": "Gambling Odds",
+          "value": "odds"
+        },
+        {
+          "display": "Nothing",
+          "value": "nothing"
+        }
+      ],
+      "default": "record"
+    },
+    {
+      "id": "displayTop",
+      "name": "Top Display",
+      "type": "dropdown",
+      "desc": "A toggle of what to display on the top shelf.",
+      "options": [
+        {
+          "display": "League Name",
+          "value": "league"
+        },
+        {
+          "display": "Current Time",
+          "value": "time"
+        },
+        {
+          "display": "Game Info Only",
+          "value": "gameinfo"
+        }
+      ],
+      "default": "league"
+    },
+    {
+      "id": "displayTimeColor",
+      "name": "Top Display Color",
+      "type": "dropdown",
+      "desc": "Select which color you want the top display to be.",
+      "options": [
+        {
+          "display": "White",
+          "value": "#FFF"
+        },
+        {
+          "display": "Yellow",
+          "value": "#FF0"
+        },
+        {
+          "display": "Red",
+          "value": "#F00"
+        },
+        {
+          "display": "Blue",
+          "value": "#00F"
+        },
+        {
+          "display": "Green",
+          "value": "#0F0"
+        },
+        {
+          "display": "Orange",
+          "value": "#FFA500"
+        }
+      ],
+      "default": "#FFA500"
+    }
+  ],
+  "preview": []
+}
